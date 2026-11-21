@@ -105,4 +105,4 @@ What I want to add next:
 
 ## Demo
 
-Video walkthrough: coming soon
+Video walkthrough: [Watch on YouTube](https://youtu.be/koPBYRH5bJ8)
